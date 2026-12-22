@@ -1,0 +1,6 @@
+body{margin:0;font-family:Georgia,serif;background:#fdf6ec;color:#3d2b1f;text-align:center}
+header{background:linear-gradient(135deg,#c8643c,#e8a35a);color:#fff;padding:90px 20px}
+h1{font-size:64px;margin:0}header p{font-size:22px}
+main{display:flex;gap:24px;justify-content:center;padding:60px 20px;flex-wrap:wrap}
+section{background:#fff;border-radius:16px;padding:28px;width:260px;box-shadow:0 8px 24px #0001}
+footer{padding:30px;opacity:.7}
