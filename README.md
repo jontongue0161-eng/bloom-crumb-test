@@ -13,3 +13,8 @@ Prices are in `index.html`.
 ```css
 h1 { color: brown; }
 ```
+
+## Jobs
+
+- [ ] Add some photos
+- [x] List opening hours
